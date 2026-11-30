@@ -54,16 +54,16 @@ A selection of individual, research, and collaborative projects. Team projects a
 
 ### Mobile & Virtual Reality Development
 
-The VR projects below are individual builds. University source repositories and APK releases are private; public walkthrough videos are linked where available.
+The VR projects below are individual builds. University source repositories and APK releases are private.
 
 | Project | Description | Technologies | Repository / Demo |
 |---|---|---|---|
-| Ferris Wheel — Tideline Pier | WebXR coastal pier experience featuring a Ferris wheel with upright cabins, lighting, and headset navigation. | Three.js, JavaScript, WebXR | [Live demo](https://tideline-pier.tideline-pier.workers.dev) · [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
-| Tennis Return Trainer | Quest tennis practice with ball drag and spin, racket contact, and scored target returns. | Unity, C#, Meta Quest | [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
-| DJ Procedural Trainer | Interactive DJ setup procedure with nine ordered steps, tool use, sockets, and reset behavior. | Unity, C#, Meta Quest | [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
-| Sanford Stadium Scavenger Hunt | Search a simplified Sanford Stadium for five target objects among twenty distractors. | Unity, C#, Meta Quest | [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
-| Bonjour Café | Practice spoken French with a virtual tutor in a Paris café. | Unity, C#, Meta Quest | [Demo video](https://youtu.be/o6E3qv654EY) · [Source (private)](https://github.com/ugavrclass2026/portfolio-2-matiashadjadj) |
-| Desk Golf | Play a nine-hole putting course fitted to a real tabletop in Quest passthrough. | Unity, C#, Meta Quest passthrough | [Demo video](https://youtu.be/o6E3qv654EY) · [Source (private)](https://github.com/ugavrclass2026/portfolio-2-matiashadjadj) |
+| Ferris Wheel — Tideline Pier | WebXR coastal pier experience featuring a Ferris wheel with upright cabins, lighting, and headset navigation. | Three.js, JavaScript, WebXR | [Live demo](https://tideline-pier.tideline-pier.workers.dev) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
+| Tennis Return Trainer | Quest tennis practice with ball drag and spin, racket contact, and scored target returns. | Unity, C#, Meta Quest | <u>[Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj)</u> |
+| DJ Procedural Trainer | Interactive DJ setup procedure with nine ordered steps, tool use, sockets, and reset behavior. | Unity, C#, Meta Quest | <u>[Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj)</u> |
+| Sanford Stadium Scavenger Hunt | Search a simplified Sanford Stadium for five target objects among twenty distractors. | Unity, C#, Meta Quest | <u>[Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj)</u> |
+| Bonjour Café | Practice spoken French with a virtual tutor in a Paris café. | Unity, C#, Meta Quest | <u>[Source (private)](https://github.com/ugavrclass2026/portfolio-2-matiashadjadj)</u> |
+| Desk Golf | Play a nine-hole putting course fitted to a real tabletop in Quest passthrough. | Unity, C#, Meta Quest passthrough | [Source (private)](https://github.com/ugavrclass2026/portfolio-2-matiashadjadj) |
 
 
 ## ⚡ Tech Stack
