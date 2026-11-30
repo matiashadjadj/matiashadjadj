@@ -34,16 +34,36 @@ and hands-on experience solving real-world business problems.
 
 ## 📂 Project Portfolio
 
-A collection of personal, academic, research, and collaborative projects.
+A selection of individual, research, and collaborative projects. Team projects are labeled, and my contributions are described where commit history confirms them.
 
-| Project | Description | Technologies | Repository |
+### Software Engineering & Web Development
+
+| Project | Description | Technologies | Repository / Demo |
 |---|---|---|---|
-| Headstone Restoration Management System | Full-stack business management platform for employee management, job scheduling, and field operations. | React, Django, PostgreSQL | [View Project](REPO_URL) |
-| Human Digital Twin Research | AI-driven anomaly detection for healthcare and patient monitoring. | Python, Deep Learning, Genetic Algorithms | [View Project](https://github.com/matiashadjadj/human-digital-twin-health-monitoring) |
-| Cinema Management System | Application for movie scheduling, reservations, and payment workflows. | Django, PostgreSQL | [View Project](REPO_URL) |
-| Stock Market KPI Analyzer | Automated financial data collection and stock performance analysis. | Python, yfinance | [View Project](REPO_URL) |
-| Mobile Application Development | Native Android application development projects. | Java, Android Studio | [View Project](REPO_URL) |
-| Virtual Reality Applications | Interactive and immersive VR experiences. | Unity, C# | [View Project](REPO_URL) |
+| Headstone Restoration Management System | Full-stack operations platform for customer and cemetery records, restoration jobs, staff scheduling, role-based access, photo archives, and invoicing. My work focused on backend development, data models, APIs, authentication, and deployment. | React, Django, PostgreSQL, Stripe | [Public repository](https://github.com/matiashadjadj/Headstone-Restoration) · [Live app](https://headstone-restoration.onrender.com) |
+| Cinema E-Booking System (collaborative) | Theatre booking workflow for movie and showtime browsing, seat selection, checkout, and administration. My commits include the backend skeleton and promo-code checkout. | Django, Python, TypeScript, JavaScript | [Public fork](https://github.com/matiashadjadj/Cinema-E-Booking-System) · [Original team repository](https://github.com/AJAHANI16/Cinema-E-Booking-System) |
+| DevDogs Community Resource Forum (collaborative) | Community forum project for UGA computer science students, built as a full-stack web app with a relational database and Docker-based local setup. | Next.js, TypeScript, Drizzle ORM, MySQL, Tailwind CSS, Docker | [Public repository](https://github.com/matiashadjadj/Community-Resource-Forum) · [Original DevDogs repository](https://github.com/DevDogsUGA/Community-Resource-Forum) |
+| UGA Traffic & Bus Routes (collaborative) | Full-stack UGA traffic map with live bus data, user accounts, and saved route presets. My commits include MongoDB integration and loading saved presets into the map. | Next.js, TypeScript, MongoDB, Mongoose, NextAuth, Passio GO, TomTom | [University repository (private)](https://github.com/CSCI4300-Web-Programming/am-class-group-project-group-3) |
+
+### Data Analytics & Artificial Intelligence
+
+| Project | Description | Technologies | Repository / Demo |
+|---|---|---|---|
+| Human Digital Twin Research | Notebook-based research prototype exploring machine-learning and genetic-algorithm approaches to anomaly detection in patient data for health monitoring. | Python, Jupyter Notebook, Machine Learning, Genetic Algorithms | [Public repository](https://github.com/matiashadjadj/human-digital-twin-health-monitoring) |
+| Stock Analysis & Portfolio Optimization with Generative AI | Downloads market data, calculates financial indicators and KPIs, generates LLM-assisted executive summaries, and compares portfolio optimization using Modern Portfolio Theory and Black-Litterman. | Python, Jupyter Notebook, OpenAI, LangChain, yfinance, PyPortfolioOpt | [Public repository](https://github.com/matiashadjadj/StockAnalysisAndOptimizationWithGenerativeAI) |
+
+### Mobile & Virtual Reality Development
+
+The VR projects below are individual builds. University source repositories and APK releases are private; public walkthrough videos are linked where available.
+
+| Project | Description | Technologies | Repository / Demo |
+|---|---|---|---|
+| Ferris Wheel — Tideline Pier | WebXR coastal pier experience featuring a Ferris wheel with upright cabins, lighting, and headset navigation. | Three.js, JavaScript, WebXR | [Live demo](https://tideline-pier.tideline-pier.workers.dev) · [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
+| Tennis Return Trainer | Quest tennis practice with ball drag and spin, racket contact, and scored target returns. | Unity, C#, Meta Quest | [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
+| DJ Procedural Trainer | Interactive DJ setup procedure with nine ordered steps, tool use, sockets, and reset behavior. | Unity, C#, Meta Quest | [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
+| Sanford Stadium Scavenger Hunt | Search a simplified Sanford Stadium for five target objects among twenty distractors. | Unity, C#, Meta Quest | [Walkthrough](https://youtu.be/a-65s5lTT7I) · [Source (private)](https://github.com/ugavrclass2026/portfolio-1-matiashadjadj) |
+| Bonjour Café | Practice spoken French with a virtual tutor in a Paris café. | Unity, C#, Meta Quest | [Demo video](https://youtu.be/o6E3qv654EY) · [Source (private)](https://github.com/ugavrclass2026/portfolio-2-matiashadjadj) |
+| Desk Golf | Play a nine-hole putting course fitted to a real tabletop in Quest passthrough. | Unity, C#, Meta Quest passthrough | [Demo video](https://youtu.be/o6E3qv654EY) · [Source (private)](https://github.com/ugavrclass2026/portfolio-2-matiashadjadj) |
 
 
 ## ⚡ Tech Stack
