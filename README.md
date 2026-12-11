@@ -1,12 +1,10 @@
 # Hi, I'm Matias Hadjadj! 👋
 
-### Incoming M.S. in Information Technology Student @ Florida State University
+### M.S. in Information Technology Student @ Florida State University
 
 ## 🚀 About Me
 
-I'm a graduating Software Development student at the University of Georgia.
-In January 2027, I will begin my Master's in Information Technology at
-Florida State University.
+I'm a master's student in Information Technology at Florida State University.
 
 I'm passionate about bridging the gap between technology and business,
 with interests in **Technology Consulting, Solutions Engineering,
@@ -15,8 +13,8 @@ Data Analytics, and Artificial Intelligence**.
 My background combines software development, data analytics, AI research,
 and hands-on experience solving real-world business problems.
 
-- 🎓 B.S. in Software Development — December 2026
 - 🎓 M.S. in Information Technology — Starting January 2027
+- 🎓 B.S. in Software Development — December 2026
 - 💼 Former Data Analyst Intern at Crémieux, New York City
 - 🔬 Undergraduate research in AI and Human Digital Twins
 - 🌎 International experience across France and the United States
